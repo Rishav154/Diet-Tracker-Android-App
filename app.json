@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "DeitTracker",
-    "slug": "DeitTracker",
+    "name": "DietTrack",
+    "slug": "diettrack",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -16,14 +16,19 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+        "backgroundColor": "#ffffff",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "package": "com.rishavdev.diettrack"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a365b655-fd1c-4a5d-b2ec-64682176b785"
+      }
+    },
+    "owner": "rishavdev"
   }
 }
